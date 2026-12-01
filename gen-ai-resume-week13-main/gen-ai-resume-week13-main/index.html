@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- html2pdf.js library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
+
+<!-- Your JavaScript file -->
+<script src="script.js" defer></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">My Portfolio</a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Jenna Eberly</h1>
+
+            <p class="tagline">
+                Creative Thinker | Designer | Developer
+            </p>
+
+            <p class="hero-description">
+                Creating meaningful experiences through creativity,
+                curiosity, and thoughtful design.
+            </p>
+
+            <a href="#projects" class="hero-button">Explore My Work</a>
+            <button type="button" id="downloadPDF" class="download-button">
+    Download Resume PDF
+</button>
+</button>
+        </div>
+    </header>
+
+
+    <!-- About Me -->
+    <section id="about" class="section about-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-content">
+
+            <img
+                src="https://placehold.co/350x350/667C60/F5F2E9?text=Your+Photo"
+                alt="Profile picture"
+                class="profile-picture"
+            >
+
+            <div class="about-text">
+                <h3>A little about myself...</h3>
+
+                <p>
+        I am a web development student with experience in HTML, CSS, 
+        JavaScript, and React. I enjoy creating interactive, user-friendly 
+        websites and have applied my skills through projects such as 
+        developing a to-do list application. I am passionate about learning 
+        new technologies, strengthening my development skills, and exploring 
+        creative solutions to technical challenges. Outside of web 
+        development, I enjoy playing video games and discovering new sources
+        of inspiration.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Experience -->
+   
+<section id="experience" class="section experience-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+        <h2>Experience</h2>
+    </div>
+
+    <div class="experience-list">
+
+        <!-- Experience 1 -->
+        <div class="experience-item">
+            <div class="experience-date">2024 - Present</div>
+
+            <div class="experience-details">
+                <h3>Junior Web Developer</h3>
+                <h4>Freelance / Personal Projects</h4>
+
+                <p>
+                    Designed and developed responsive websites using HTML,
+                    CSS, JavaScript, and React. Created interactive
+                    applications, including a to-do list app, while
+                    practicing user interface design, debugging, and
+                    version control with Git.
+                </p>
+            </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-item">
+            <div class="experience-date">2022 - 2024</div>
+
+            <div class="experience-details">
+                <h3>Customer Service Associate</h3>
+                <h4>Retail Company</h4>
+
+                <p>
+                    Assisted customers, answered questions, and resolved
+                    problems in a fast-paced environment. Developed strong
+                    communication, teamwork, and problem-solving skills
+                    while maintaining a positive customer experience.
+                </p>
+            </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="experience-item">
+            <div class="experience-date">2020 - 2022</div>
+
+            <div class="experience-details">
+                <h3>Administrative Assistant</h3>
+                <h4>Office Company</h4>
+
+                <p>
+                    Organized documents, maintained records, and assisted
+                    with daily office operations. Strengthened attention
+                    to detail, time management, organization, and
+                    professional communication skills.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Skills -->
+  <section id="skills" class="section skills-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I BRING TO THE TABLE</p>
+        <h2>My Skills</h2>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>HTML</span>
+                <span>90%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress html"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>CSS</span>
+                <span>85%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress css"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>JavaScript</span>
+                <span>80%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress javascript"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>React</span>
+                <span>75%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress react"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>Git</span>
+                <span>80%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress git"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section projects-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">A SELECTION OF MY WORK</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-image project-image-one">
+                    <span>01</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>To-Do List Application</h3>
+
+                  <p>
+                       <b>Technologies:</b> React, Firebase
+                    </p>
+                          <p>
+                    Developed an interactive to-do list application 
+                    using React and Firebase to help users organize 
+                    and manage daily tasks. Implemented features for
+                    adding, editing, completing, and deleting tasks, 
+                    with Firebase providing data storage and 
+                    synchronization.
+                    </p>
+
+
+                    <a href="#">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image project-image-two">
+                    <span>02</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Personal Blog Website</h3>
+
+                    <p>
+                       <b>Technologies:</b> HTML, CSS, JavaScript
+                    </p>
+                          <p>
+                    Designed and developed a personal blog website using 
+                    HTML, CSS, and JavaScript, focusing on a clean layout 
+                    and user-friendly navigation. Created responsive page 
+                    layouts and interactive elements to organize and display 
+                    blog posts.
+                    </p>
+
+                    <a href="#">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image project-image-three">
+                    <span>03</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Weather Application</h3>
+
+                      <p>
+                       <b>Technologies:</b> JavaScript, Public Weather API, HTML, CSS
+                    </p>
+                          <p>
+                    Built a weather application using JavaScript and a public weather 
+                    API to retrieve and display real-time weather information. Implemented 
+                    location-based weather searches and dynamic displays for temperature, 
+                    weather conditions, and other forecast details.
+                    </p>
+                    <a href="#">View Project →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+
+            <p>
+                Have a question or want to work together?
+                I'd love to hear from you.
+            </p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+
+    <label for="name">Your Name</label>
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+    >
+
+    <label for="email">Email Address</label>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+    >
+
+    <label for="message">Message</label>
+    <textarea
+        id="message"
+        name="message"
+        rows="5"
+        placeholder="Write your message here..."
+    ></textarea>
+
+    <button type="submit" class="submit-button">
+        Send Message
+    </button>
+
+    <!-- Validation error appears here -->
+    <p id="formError" class="form-error" role="alert" aria-live="polite"></p>
+
+</form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Jenna Eberly. All Rights Reserved.</p>
+        <p>Designed with care and a little inspiration from nature.</p>
+    </footer>
+
+</body>
+</html>
